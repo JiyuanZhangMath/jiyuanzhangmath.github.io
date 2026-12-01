@@ -9,6 +9,8 @@ Here are some interesting events, but I may not participate in all of these.
 
 - [XXII Brunel-Bielefeld Workshop on Random Matrix Theory and Applications](https://www.brunel.ac.uk/news-and-events/events/2026/XXII-Brunel-Bielefeld-Workshop-on-Random-Matrix-and-Applications){:target="_blank" rel="noopener noreferrer"}, Brunel University, London, U.K., December 18-19, 2026.
 
+- [2027 Annual Conference on Random Matrix Theory and Applications](https://tsimf.tsinghua.edu.cn/info/1605/1936.htm){:target="_blank" rel="noopener noreferrer"}, Tsinghua Sanya International Mathematics Forum, Sanya, China, Jan 14-17, 2027
+
 - [Integrability, Probability, and Interactions](https://sites.google.com/view/integrability-probability/){:target="_blank" rel="noopener noreferrer"}, University of Leipzig, Leipzig, Germany, Mar 1-5, 2027.
 
 - [Combinatorial Structures, Integrable Probability, and Topological Recursion](https://integrable.impan.pl/index.html){:target="_blank" rel="noopener noreferrer"},  Institute of the Polish Academy of Sciences (IMPAN), Warsaw, Poland, May 17 -June 18, 2027. 
