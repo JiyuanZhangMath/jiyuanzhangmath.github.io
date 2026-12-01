@@ -8,6 +8,14 @@ layout: page
 
 **2026**
 
+- Visiting Jiangsu Normal University，Xuzhou, China, Dec 1-3, 2026.
+
+- Visiting Fudan University，Shanghai, China, Nov 16-27, 2026.
+
+- Visiting Hong Kong University, Hong Kong, China, Nov 11-12, 2026.
+
+- Visiting Chinese Academy of Sciences and the University of the Chinese Academy of Sciences, Beijing, China, Oct 21-26, 2026.
+
 - Visiting Fudan University, Shanghai, China, Oct 11-14, 2026.
 
 - [Non-Commutative Probability and Related Topics 2026](https://joint.imi.kyushu-u.ac.jp/post-21060/){:target="_blank" rel="noopener noreferrer"} [日本語](https://sites.google.com/view/ncprt2026?usp=sharing){:target="_blank" rel="noopener noreferrer"}, Kyushu University, Fukuoka, Japan, Oct 7-9, 2026. (scheduled)
