@@ -9,7 +9,7 @@ Here are some interesting events, but I may not participate in all of these.
 
 - [Integrability, Probability, and Interactions](https://sites.google.com/view/integrability-probability/){:target="_blank" rel="noopener noreferrer"}, University of Leipzig, Leipzig, Germany, Mar 1-5, 2027.
 
-- [Combinatorial Structures, Integrable Probability, and Topological Recursion](https://integrable.impan.pl/index.html){:target="_blank" rel="noopener noreferrer"},  Institute of the Polish Academy of Sciences (IMPAN), Warsaw, Poland, May 17 -June 18, 2027. 
+- [Combinatorial Structures, Integrable Probability, and Topological Recursion](https://integrable.impan.pl/index.html){:target="_blank" rel="noopener noreferrer"}, Institute of the Polish Academy of Sciences (IMPAN), Warsaw, Poland, May 17 -June 18, 2027. 
 
 - [Universality in Probability and Mathematical Physics](https://www.mittag-leffler.se/activities/universality-in-probability-and-mathematical-physics/){:target="_blank" rel="noopener noreferrer"}, Mittag Leffler Institute, Djursholm, Sweden, May 24-28, 2027.
 
