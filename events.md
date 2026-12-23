@@ -4,10 +4,6 @@ layout: page
 ---
 
 Here are some interesting events, but I may not participate in all of these.
-  
-- [Probability Symposium 2026](https://sites.google.com/view/2026-probability-symposium/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0){:target="_blank" rel="noopener noreferrer"}, Kyoto University, Kyoto, Japan, Dec 21-24, 2026
-
-- [XXII Brunel-Bielefeld Workshop on Random Matrix Theory and Applications](https://www.brunel.ac.uk/news-and-events/events/2026/XXII-Brunel-Bielefeld-Workshop-on-Random-Matrix-and-Applications){:target="_blank" rel="noopener noreferrer"}, Brunel University, London, U.K., December 18-19, 2026.
 
 - [2027 Annual Conference on Random Matrix Theory and Applications](https://tsimf.tsinghua.edu.cn/info/1605/1936.htm){:target="_blank" rel="noopener noreferrer"}, Tsinghua Sanya International Mathematics Forum, Sanya, China, Jan 14-17, 2027. (scheduled)
 
