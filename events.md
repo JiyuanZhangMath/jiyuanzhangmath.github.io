@@ -15,6 +15,8 @@ Here are some interesting events, but I may not participate in all of these.
 
 - [Random Matrix Theory, KPZ Universality, and Integrable Structures](https://www.birs.ca/events/2027/5-day-workshops/27w5800){:target="_blank" rel="noopener noreferrer"}, Advanced Study in Mathematics, Hangzhou, China, Jun 13-18, 2027. (scheduled)
 
+- [2027 Summer Research Program on Random Matrix Theory](https://math.csu.edu.cn/info/1737/14081.htm){:target="_blank" rel="noopener noreferrer"}, Central South University, Changsha, China, Jun 20 - Jul 4, 2027. (scheduled)
+
 - [QMATH 17](https://qmath17.github.io/){:target="_blank" rel="noopener noreferrer"}, Kyushu University, Fukuoka, Japan, Sep 4-8, 2028.
 
 
